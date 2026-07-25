@@ -1,0 +1,12 @@
+query GetCountries {
+  countries {
+    code
+    name
+    capital
+    emoji
+    currency
+    continent {
+      name
+    }
+  }
+}

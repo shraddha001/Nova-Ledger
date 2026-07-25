@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "471214652570",
+    "project_id": "nova-ladger",
+    "storage_bucket": "nova-ladger.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471214652570:android:72120d0febfb7950fa7323",
+        "android_client_info": {
+          "package_name": "com.sm.blockchainlearning"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbZEJvTUKrtHiz7rjiftcFPrw4hbF-UU4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

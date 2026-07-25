@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Nova Ledger crypto palette -->
+    <color name="nova_void">#FF05070D</color>
+    <color name="nova_ink">#FF0B1020</color>
+    <color name="nova_slate">#FF141B2D</color>
+    <color name="nova_panel">#FF1A2338</color>
+    <color name="nova_line">#FF2A3550</color>
+    <color name="nova_gold">#FFE6B84A</color>
+    <color name="nova_gold_dim">#33E6B84A</color>
+    <color name="nova_mint">#FF3DDC97</color>
+    <color name="nova_rose">#FFFF6B7A</color>
+    <color name="nova_text">#FFF4F6FB</color>
+    <color name="nova_text_secondary">#FF9AA3B8</color>
+    <color name="nova_text_muted">#FF6B7388</color>
+</resources>

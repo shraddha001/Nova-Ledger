@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.BlockChainLearning" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/nova_gold</item>
+        <item name="colorOnPrimary">@color/nova_void</item>
+        <item name="android:colorBackground">@color/nova_void</item>
+        <item name="android:statusBarColor">@color/nova_void</item>
+        <item name="android:windowBackground">@drawable/bg_crypto_atmosphere</item>
+        <item name="android:fontFamily">@font/dm_sans_family</item>
+        <item name="fontFamily">@font/dm_sans_family</item>
+    </style>
+</resources>

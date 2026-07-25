@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nova Ledger</string>
+    <string name="brand_mark">NL</string>
+    <string name="brand_tagline">Trade smarter. Hold longer.</string>
+
+    <string name="login_headline">Enter the market</string>
+    <string name="login_subtitle">Sign in with your phone. We\'ll send a one-time code — no passwords to leak.</string>
+    <string name="phone_hint">Phone number</string>
+    <string name="country_code_hint">+91</string>
+    <string name="continue_cta">Continue</string>
+    <string name="terms_notice">By continuing you agree to secure OTP verification via SMS.</string>
+
+    <string name="otp_headline">Verify it\'s you</string>
+    <string name="otp_subtitle">Code sent to %1$s</string>
+    <string name="otp_hint">6-digit code</string>
+    <string name="verify_cta">Verify &amp; enter</string>
+    <string name="resend_otp">Resend code</string>
+    <string name="resend_otp_in">Resend in %1$ds</string>
+    <string name="change_number">Change number</string>
+
+    <string name="portfolio_label">Total balance</string>
+    <string name="portfolio_change">+2.4% today</string>
+    <string name="markets_title">Markets</string>
+    <string name="quick_buy">Buy</string>
+    <string name="quick_sell">Sell</string>
+    <string name="quick_send">Send</string>
+    <string name="quick_receive">Receive</string>
+    <string name="sign_out">Sign out</string>
+    <string name="welcome_user">Welcome back</string>
+
+    <string name="error_invalid_phone">Enter a valid phone number</string>
+    <string name="error_invalid_otp">Enter the 6-digit code</string>
+    <string name="error_generic">Something went wrong. Try again.</string>
+    <string name="error_otp_failed">Could not verify code</string>
+    <string name="error_send_failed">Could not send OTP</string>
+
+    <string name="splash_loading">Opening vault…</string>
+</resources>
